@@ -10,3 +10,4 @@ for i in range(3):
     print('\n Tente novamente!')
 
 print(f'\n\n Número: {num1}')
+    
